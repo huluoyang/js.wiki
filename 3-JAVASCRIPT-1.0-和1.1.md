@@ -1,3 +1,8 @@
 1995年12月4日，Netscape Communications Corporation和Sun Microsystems通过联合新闻稿，发布了JavaScript [Netscape and Sun 1995;附录F]。在新闻稿中，JavaScript被描述为“面向对象的脚本语言”，可用于编写“能修改Java对象的属性和行为”的动态脚本。它能作为“Java的补充，简化网络程序的开发过程。” 两家公司试图在Java和JavaScript语言之间建立牢固的联系，即使它们的设计只是在表面上相似。然而，由于它们相似的名称和类似的编程语言风格，一直令外界混肴。
 
+JavaScript，最开始被称为“LiveScript”，并且收录于Netscape Navigator 2.0的beta版本[Netscape 1995b]，在1995年9月首次向公众公开。该版本之后又有四个beta版本，直到1996年3月生产的Navigator 2.0发行版为止。发行版支持JavaScript 1.0。 Netscape Enterprise Server 2.0也在3月[Netscape 1996f]中发布，并将JavaScript 1.0集成到其LiveWire服务器端脚本组件中。
 
+![figure2](https://github.com/huluoyang/js/blob/master/img/figure2.PNG)
+Fig.2. Mocha控制台。Brendan Eich第一个Mocha样品是运行在“Mocha控制台”上， 这个控制台在Netscape 2
+
+JavaScript只是Netscape Navigator的一个相对较小的功能。因此，其开发受到整个Navigator 2.0计划的约束，而该计划要求在1995年8月冻结功能。JavaScript 1.0的所有功能实质上是八月份Mocha项目中，正在开发或即将开发的任务分支。即使Eich在整个Navigator 2.0发布过程中，不断修复Mocha项目中的错误，该Javascript 1.0的所有功能相对于设想的语言设计而言仍不完整，并且出现各种有问题和边缘案例的错误。Brendan Eich在1.0发行之前不久接受了[Shah 1996]的采访，他回应了JavaScript如何作为Java的延申和初始匆忙发行最初版本的原因：
