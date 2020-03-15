@@ -1,4 +1,3 @@
-# Preface
 ##### 作者：Allen Wirfs-Brock
 ##### 翻译：胡落阳
 
