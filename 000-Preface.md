@@ -1,7 +1,5 @@
-# JavaScript: The First 20 Years 
-作者：Allen Wirfs-Brock
-
-翻译：胡落阳
+##### 作者：Allen Wirfs-Brock
+##### 翻译：胡落阳
 
 2020年3月12日，我们的论文终于完成并提交给 ACM（国际计算机协会）。
 
