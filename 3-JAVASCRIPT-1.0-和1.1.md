@@ -3,6 +3,7 @@
 JavaScript，最开始被称为“LiveScript”，并且收录于Netscape Navigator 2.0的beta版本[Netscape 1995b]，在1995年9月首次向公众公开。该版本之后又有四个beta版本，直到1996年3月生产的Navigator 2.0发行版为止。发行版支持JavaScript 1.0。 Netscape Enterprise Server 2.0也在3月[Netscape 1996f]中发布，并将JavaScript 1.0集成到其LiveWire服务器端脚本组件中。
 
 ![figure2](https://github.com/huluoyang/js/blob/master/img/figure2.PNG)
-Fig.2. Mocha控制台。Brendan Eich第一个Mocha样品是运行在“Mocha控制台”上， 这个控制台在Netscape 2
+
+Fig.2. Mocha控制台。Brendan Eich第一个Mocha样品是运行在“Mocha控制台”上， 这个控制台是在SGI UNI 工作台上的Netscape 2的pre-alpha版本。相同的Mocha控制台作为Netscape 2正式版本的一部分发布。它除了名称外，基本上没有变化。这个截图是在Windows 95上运行的Netscape 2.02。在浏览器地址栏中输入 _mocha:_ 来激活Mocha控制台-对于正式版Netscape 2，更改为输入 _javascript:_ ，但输入_mocha：_仍然有效。激活控制台后，浏览器会打开一个含两个内嵌框的页面。将Mocha表达式输入到下面的文字内嵌框后，运算结果会显示在上面的内容内嵌框。此示例显示了调用内置警报功能，弹出窗口显示了表达式的运算结果。需要注意的是，原始的演示版本在弹出窗口中显示“Mocha Alert”，而不是“JavaScript Alert”。
 
 JavaScript只是Netscape Navigator的一个相对较小的功能。因此，其开发受到整个Navigator 2.0计划的约束，而该计划要求在1995年8月冻结功能。JavaScript 1.0的所有功能实质上是八月份Mocha项目中，正在开发或即将开发的任务分支。即使Eich在整个Navigator 2.0发布过程中，不断修复Mocha项目中的错误，该Javascript 1.0的所有功能相对于设想的语言设计而言仍不完整，并且出现各种有问题和边缘案例的错误。Brendan Eich在1.0发行之前不久接受了[Shah 1996]的采访，他回应了JavaScript如何作为Java的延申和初始匆忙发行最初版本的原因：
