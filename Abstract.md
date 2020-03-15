@@ -1,4 +1,3 @@
-# Abstract
 ##### 作者：ALLEN WIRFS-BROCK, Wirfs-Brock Associates, Inc., USA 
 ##### 作者：BRENDAN EICH, Brave Software, Inc., USA
 ##### 审阅：Sukyoung Ryu, KAIST, South Korea
